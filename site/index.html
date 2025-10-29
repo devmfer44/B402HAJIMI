@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>哈基米/Hajimi — B402HAJIMI Mint</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <!-- ethers -->
+  <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+  <!-- web3modal v1 + walletconnect v2 provider -->
+  <script src="https://cdn.jsdelivr.net/npm/web3modal@1.9.12/dist/index.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@walletconnect/web3-provider@1.8.0/dist/umd/index.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main class="container">
+    <img class="avatar" src="assets/cat_profile.png" alt="cat"/>
+    <h1>B402HAJIMI</h1>
+
+    <p class="headline">
+      哈基米/Hajimi - BSC<br/>
+      中国最火的模因文化-哈基米，正在面向全世界病毒式传播，在这里全球成员在用表情包交流，碰撞与交融在这里汇聚。<br/>
+      Hajimi, the most popular meme culture in China.
+    </p>
+    <p class="subtitle">
+      First fully onchain NFT SVG art • b402 • ERC-8004<br/>
+      ERC-8004 lets agents find + verify each other. b402 lets them transact instantly, gas-free.
+    </p>
+
+    <p id="supply" class="supply">Loading supply…</p>
+
+    <section class="links">
+      <a class="btn" id="connectBtn">🔗 Connect Wallet </a>
+      <div class="row">
+        <input id="qty" type="number" min="1" max="20" value="1"/>
+        <a class="btn primary" id="mintBtn">🪙 Mint</a>
+      </div>
+      <a class="btn outline" id="approveBtn">✅ Approve HAJIMI</a>
+      <a class="btn glow" id="b402Btn">⚡ Mint via b402 (gas-free)</a>
+
+      <a class="btn" id="viewContract" target="_blank">📜 View Contract</a>
+      <div class="socials">
+        <a class="chip" href="#" target="_blank">🐦 Twitter</a>
+        <a class="chip" href="#" target="_blank">💬 Telegram</a>
+        <a class="chip" href="#" target="_blank">📚 Docs</a>
+      </div>
+    </section>
+
+    <footer>Powered by BNB • b402 • ERC-8004 • ethers.js • Web3Modal</footer>
+  </main>
+</body>
+</html>
